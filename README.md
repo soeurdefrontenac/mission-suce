@@ -48,10 +48,12 @@ Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secon
 ## Tes stratégies
 Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le chien dehors pour limiter ses prises. Alterne repos, exploration, pêche et câlins selon tes préférences. Les poissons, les pattes, les cœurs et les points de suces sont des récompenses distinctes.
 
-**Version 0.13.0 — huit niveaux.**
+**Version 0.13.1 — huit niveaux.**
 
 [Jouer à Mission suce !](https://soeurdefrontenac.github.io/mission-suce/)
 
 ## Victoire et palmarès
 
 L’aventure se termine immédiatement à 50 suces cumulées, y compris les suces magiques. Le dernier niveau se répète jusqu’à la victoire. Le palmarès personnel compare les poissons, câlins de maman, papa, petit frère ou sœur et grand-maman, pattes du chien et étoiles des parties terminées. Les résultats restent dans le navigateur, sans compte; ils peuvent disparaître si les données locales sont effacées.
+
+Le score global est la somme des 50 suces, des poissons, des câlins de maman, papa, petit frère ou sœur et grand-maman, et des pattes du chien. Chaque récompense vaut un point. Les étoiles restent distinctes. Le meilleur score global constitue le record personnel à dépasser; les anciens résultats sont recalculés selon cette formule.
