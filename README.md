@@ -26,11 +26,32 @@ Le jour dure 120 secondes, dont les dix dernières constituent le crépuscule. L
 3. Approfondis tes stratégies.
 4. Explore un nouveau labyrinthe.
 5. Un lit disparaît : planifie mieux ton repos.
-6. Un deuxième bébé dort le jour et recherche les suces la nuit.
+6. Le petit frère ou la petite sœur te suit le jour, se fatigue et recherche les suces la nuit.
+7. Découvre la cour, grand-maman et la suce magique.
+8. Découvre l’étang et la pêche.
 
-## Conseils
-Ramasse les suces menacées par le chien, profite des câlins pour le calmer et conserve de l’énergie pour la nuit. Les parents te raccompagnent au lit s’ils te surprennent la nuit. Tu peux privilégier les points ou les relations affectives, sans obligation de tout maximiser.
+## La complicité fraternelle
+Trois doubles cœurs 💕 par jour, avec cinq secondes entre les câlins récompensés. Le petit frère peut te suivre dehors. Au crépuscule, il se dirige vers le lit près de la porte, même épuisé, et ramasse les suces rencontrées sur son trajet sans détour. La nuit, il peut quitter son lit pour chercher les suces.
 
-**Version publique 0.8.3 — six niveaux.**
+## La cour et grand-maman
+Le chien accompagne bébé dehors le jour : cela protège les suces de la maison tant qu’il reste dehors. Grand-maman offre jusqu’à trois cœurs mauves 💜 par jour. Si tu rentres volontairement au crépuscule, elle rejoint la maison et cherche un lit; un câlin nocturne rapporte un cœur mauve supplémentaire par nuit. Tu peux partager son lit. Sinon, elle s’endort dehors. La nuit, après cinq secondes dehors, la police intervient et les parents te raccompagnent au lit; la porte est verrouillée jusqu’au matin.
+
+## Les lits la nuit
+Le petit frère a priorité pour son lit; le chien rejoint un lit disponible à la nuit tombée. Grand-maman, si elle est rentrée avec toi, a priorité sur le chien. Rejoindre volontairement le chien dans son lit rapporte une patte supplémentaire et il te cède sa place. Les parents privilégient un lit libre, puis peuvent déloger le chien sans récompense; ils ne délogent pas le petit frère. Les trajets vers les lits se font case par case.
+
+## La suce magique
+Lorsque la maison est vide, une suce magique peut apparaître dans la cour la nuit. Elle offre un point supplémentaire et une étoile de bravoure si elle est récupérée la première nuit. Si tu n’as obtenu aucune suce, elle peut te permettre de sauver le niveau. Si tu as déjà des points, tu peux terminer au plus tard au lever du jour après la première nuit lorsque la maison est vide.
+
+## La pêche
+Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secondes, sans limite. Le temps et la fatigue continuent. La pêche peut se poursuivre après la tombée de la nuit jusqu’à une interruption naturelle, notamment l’intervention policière. Choisis entre prolonger la pêche et rentrer avec grand-maman pour son câlin spécial.
+
+## Tes stratégies
+Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le chien dehors pour limiter ses prises. Alterne repos, exploration, pêche et câlins selon tes préférences. Les poissons, les pattes, les cœurs et les points de suces sont des récompenses distinctes.
+
+**Version 0.13.0 — huit niveaux.**
 
 [Jouer à Mission suce !](https://soeurdefrontenac.github.io/mission-suce/)
+
+## Victoire et palmarès
+
+L’aventure se termine immédiatement à 50 suces cumulées, y compris les suces magiques. Le dernier niveau se répète jusqu’à la victoire. Le palmarès personnel compare les poissons, câlins de maman, papa, petit frère ou sœur et grand-maman, pattes du chien et étoiles des parties terminées. Les résultats restent dans le navigateur, sans compte; ils peuvent disparaître si les données locales sont effacées.
