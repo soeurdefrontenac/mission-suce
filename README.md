@@ -13,7 +13,7 @@ Tu incarnes un bébé qui explore sa maison à quatre pattes. Retrouve tes suces
 Chaque niveau contient six suces dans la maison. Chaque suce récupérée vaut un point. Lorsque toutes les suces ont été prises, il faut en avoir obtenu au moins une pour réussir. La nuit, rejoins un lit pour terminer le niveau; les parents peuvent aussi t’y raccompagner. Les points acquis ne sont pas perdus lorsqu’un parent t’intercepte. Les points et récompenses des niveaux réussis s’accumulent; un niveau raté peut être rejoué.
 
 ## Le rythme du jeu
-Le jour dure 120 secondes, dont les dix dernières constituent le crépuscule. La nuit dure 180 secondes. Le jour favorise l’exploration et les câlins; la nuit favorise les aventures et le repos. Surveille la jauge d’énergie : à zéro, bébé fait une sieste involontaire. Dormir dans un lit la nuit recharge son énergie.
+Le jour dure 60 secondes, dont les quinze dernières constituent le crépuscule. La nuit dure 30 secondes. Le jour favorise l’exploration et les câlins; la nuit favorise les aventures et le repos. Surveille la jauge d’énergie : à zéro, bébé fait une sieste involontaire. Dormir dans un lit la nuit recharge son énergie.
 
 ## Les récompenses
 - ❤️ Parents : trois câlins récompensés par jour, en alternant maman et papa, avec cinq secondes minimum entre deux câlins du même parent. Un écart de quatre cœurs déclenche un défi d’harmonie; le ramener à un ou zéro permet de gagner une étoile.
@@ -48,7 +48,7 @@ Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secon
 ## Tes stratégies
 Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le chien dehors pour limiter ses prises. Alterne repos, exploration, pêche et câlins selon tes préférences. Les poissons, les pattes, les cœurs et les points de suces sont des récompenses distinctes.
 
-**Version 0.13.5 — huit niveaux.**
+**Version 0.13.6 — huit niveaux.**
 
 [Jouer à Mission suce !](https://soeurdefrontenac.github.io/mission-suce/)
 
