@@ -48,7 +48,7 @@ Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secon
 ## Tes stratégies
 Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le chien dehors pour limiter ses prises. Alterne repos, exploration, pêche et câlins selon tes préférences. Les poissons, les pattes, les cœurs et les points de suces sont des récompenses distinctes.
 
-**Version TEST 0.13.2 — huit niveaux.** Les nouvelles interactions restent en cours de validation.
+**Version TEST 0.13.3 — huit niveaux.** Les nouvelles interactions restent en cours de validation.
 
 [Jouer à la version TEST](https://soeurdefrontenac.github.io/mission-suce/test/)
 
