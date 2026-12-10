@@ -40,7 +40,7 @@ Le chien accompagne bébé dehors le jour : cela protège les suces de la maison
 Le petit frère a priorité pour son lit; le chien rejoint un lit disponible à la nuit tombée. Grand-maman, si elle est rentrée avec toi, a priorité sur le chien. Rejoindre volontairement le chien dans son lit rapporte une patte supplémentaire et il te cède sa place. Les parents privilégient un lit libre, puis peuvent déloger le chien sans récompense; ils ne délogent pas le petit frère. Les trajets vers les lits se font case par case.
 
 ## La suce magique
-Lorsque la maison est vide, une suce magique peut apparaître dans la cour la nuit. Elle offre un point supplémentaire et une étoile de bravoure si elle est récupérée la première nuit. Si tu n’as obtenu aucune suce, elle peut te permettre de sauver le niveau. Si tu as déjà des points, tu peux terminer au plus tard au lever du jour après la première nuit lorsque la maison est vide.
+La suce magique apparaît uniquement la nuit lorsque toutes les suces de la maison ont été prises. Sa collecte termine immédiatement le niveau, sans retour au lit, ou l’aventure si le total atteint 50 suces. Elle offre un point supplémentaire et une étoile de bravoure si elle est récupérée la première nuit. Si tu n’as obtenu aucune suce, elle peut te permettre de sauver le niveau. Si tu as déjà des points, tu peux terminer au plus tard au lever du jour après la première nuit lorsque la maison est vide.
 
 ## La pêche
 Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secondes, sans limite. Le temps et la fatigue continuent. La pêche peut se poursuivre après la tombée de la nuit jusqu’à une interruption naturelle, notamment l’intervention policière. Choisis entre prolonger la pêche et rentrer avec grand-maman pour son câlin spécial.
@@ -48,7 +48,7 @@ Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secon
 ## Tes stratégies
 Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le chien dehors pour limiter ses prises. Alterne repos, exploration, pêche et câlins selon tes préférences. Les poissons, les pattes, les cœurs et les points de suces sont des récompenses distinctes.
 
-**Version TEST 0.13.3 — huit niveaux.** Les nouvelles interactions restent en cours de validation.
+**Version TEST 0.13.4 — huit niveaux.** Les nouvelles interactions restent en cours de validation.
 
 [Jouer à la version TEST](https://soeurdefrontenac.github.io/mission-suce/test/)
 
