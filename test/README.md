@@ -48,7 +48,7 @@ Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secon
 ## Tes stratégies
 Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le chien dehors pour limiter ses prises. Alterne repos, exploration, pêche et câlins selon tes préférences. Les poissons, les pattes, les cœurs et les points de suces sont des récompenses distinctes.
 
-**Version TEST 0.13.11 — huit niveaux.** Les nouvelles interactions restent en cours de validation.
+**Version TEST 0.13.12 — huit niveaux.** Les nouvelles interactions restent en cours de validation.
 
 [Jouer à la version TEST](https://soeurdefrontenac.github.io/mission-suce/test/)
 
@@ -66,4 +66,4 @@ Le cadran analogique remplace le compte à rebours : jour de 8 h à 20 h, crépu
 
 Pendant un câlin, les personnages restent visibles et le symbole affectueux apparaît au-dessus de leur tête. La patte du chien est brune dans le jeu, tandis que le compteur conserve les petites pattes noires.
 
-Nouvelle règle d’équilibre : à quatre câlins d’écart, le parent favorisé perd son halo et ne rapporte plus de cœur. À trois d’écart, il redevient admissible selon les règles habituelles. Les contacts restent libres. L’étoile d’harmonie est retirée. Deux empreintes brunes apparaissent pendant le câlin du chien.
+Nouvelle règle d’équilibre : à quatre câlins d’écart, le parent favorisé perd son halo et ne rapporte plus de cœur. À trois d’écart, il redevient admissible selon les règles habituelles. Les contacts restent libres. L’étoile d’harmonie est retirée. Les deux empreintes du pictogramme original, teintées de brun foncé, apparaissent pendant le câlin du chien.
