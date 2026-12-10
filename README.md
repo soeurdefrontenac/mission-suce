@@ -40,7 +40,7 @@ Le chien accompagne bébé dehors le jour : cela protège les suces de la maison
 Le petit frère a priorité pour son lit; le chien rejoint un lit disponible à la nuit tombée. Grand-maman, si elle est rentrée avec toi, a priorité sur le chien. Rejoindre volontairement le chien dans son lit rapporte une patte supplémentaire et il te cède sa place. Les parents privilégient un lit libre, puis peuvent déloger le chien sans récompense; ils ne délogent pas le petit frère. Les trajets vers les lits se font case par case.
 
 ## La suce magique
-Lorsque la maison est vide, une suce magique peut apparaître dans la cour la nuit. Elle offre un point supplémentaire et une étoile de bravoure si elle est récupérée la première nuit. Si tu n’as obtenu aucune suce, elle peut te permettre de sauver le niveau. Si tu as déjà des points, tu peux terminer au plus tard au lever du jour après la première nuit lorsque la maison est vide.
+La suce magique apparaît uniquement la nuit lorsque toutes les suces de la maison ont été prises. Sa collecte termine immédiatement le niveau, sans retour au lit, ou l’aventure si le total atteint 50 suces. Elle offre un point supplémentaire et une étoile de bravoure si elle est récupérée la première nuit. Si tu n’as obtenu aucune suce, elle peut te permettre de sauver le niveau. Si tu as déjà des points, tu peux terminer au plus tard au lever du jour après la première nuit lorsque la maison est vide.
 
 ## La pêche
 Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secondes, sans limite. Le temps et la fatigue continuent. La pêche peut se poursuivre après la tombée de la nuit jusqu’à une interruption naturelle, notamment l’intervention policière. Choisis entre prolonger la pêche et rentrer avec grand-maman pour son câlin spécial.
@@ -48,7 +48,7 @@ Reste sur la case de la canne à pêche : un poisson 🐟 toutes les trois secon
 ## Tes stratégies
 Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le chien dehors pour limiter ses prises. Alterne repos, exploration, pêche et câlins selon tes préférences. Les poissons, les pattes, les cœurs et les points de suces sont des récompenses distinctes.
 
-**Version 0.13.1 — huit niveaux.**
+**Version 0.13.5 — huit niveaux.**
 
 [Jouer à Mission suce !](https://soeurdefrontenac.github.io/mission-suce/)
 
@@ -57,3 +57,5 @@ Sécurise les suces sur le trajet du petit frère avant de sortir. Emmène le ch
 L’aventure se termine immédiatement à 50 suces cumulées, y compris les suces magiques. Le dernier niveau se répète jusqu’à la victoire. Le palmarès personnel compare les poissons, câlins de maman, papa, petit frère ou sœur et grand-maman, pattes du chien et étoiles des parties terminées. Les résultats restent dans le navigateur, sans compte; ils peuvent disparaître si les données locales sont effacées.
 
 Le score global est la somme des 50 suces, des poissons, des câlins de maman, papa, petit frère ou sœur et grand-maman, et des pattes du chien. Chaque récompense vaut un point. Les étoiles restent distinctes. Le meilleur score global constitue le record personnel à dépasser; les anciens résultats sont recalculés selon cette formule.
+
+Les comportements permanents s’appliquent dès le premier niveau où le personnage ou l’élément apparaît. Les cercles jaune (maman) et bleu (papa) indiquent la disponibilité pour un câlin récompensé, selon l’alternance, le délai de cinq secondes, la séparation et le maximum quotidien de trois câlins. Ils disparaissent la nuit.
